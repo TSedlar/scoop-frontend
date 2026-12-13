@@ -170,7 +170,7 @@
                 "website": "https://github.com/alire-project/alire"
             },
             {
-                "version": "3.67.0",
+                "version": "3.68.0",
                 "pkg": "alist",
                 "description": "A file list program that supports multiple storage, powered by Gin and Solidjs.",
                 "website": "https://alist.nn.ci"
@@ -192,6 +192,12 @@
                 "pkg": "allure",
                 "description": "A flexible lightweight multi-language test report tool",
                 "website": "https://allurereport.org/"
+            },
+            {
+                "version": "0.1.0",
+                "pkg": "alterx",
+                "description": "Fast and customizable subdomain wordlist generator using DSL",
+                "website": "https://docs.projectdiscovery.io/tools/alterx/overview"
             },
             {
                 "version": "5.1.3",
@@ -380,7 +386,7 @@
                 "website": "http://aspell.net/"
             },
             {
-                "version": "0.51.3",
+                "version": "0.51.4",
                 "pkg": "ast-grep",
                 "description": "A fast and polyglot tool for code searching, linting, rewriting at large scale.",
                 "website": "https://ast-grep.github.io"
@@ -758,7 +764,7 @@
                 "website": "https://github.com/8051Enthusiast/biodiff"
             },
             {
-                "version": "2.6.10",
+                "version": "2.6.11",
                 "pkg": "biome",
                 "description": "Formatter, linter, bundler, and more for JavaScript, TypeScript, JSON, HTML, Markdown, and CSS.",
                 "website": "https://biomejs.dev/"
@@ -866,7 +872,7 @@
                 "website": "https://github.com/shenwei356/brename"
             },
             {
-                "version": "1.62.0",
+                "version": "1.63.0",
                 "pkg": "broot",
                 "description": "A new way to see and navigate directory trees",
                 "website": "https://dystroy.org/broot/"
@@ -1064,7 +1070,7 @@
                 "website": "https://www.capstone-engine.org"
             },
             {
-                "version": "1.29.0",
+                "version": "1.30.0",
                 "pkg": "cargo-binstall",
                 "description": "Binary installation for rust projects",
                 "website": "https://github.com/cargo-bins/cargo-binstall"
@@ -1176,6 +1182,12 @@
                 "pkg": "chainctl",
                 "description": "Chainguard's command-line interface for managing container images, identity, and security configurations.",
                 "website": "https://edu.chainguard.dev/chainguard/chainctl-usage/"
+            },
+            {
+                "version": "0.5.2",
+                "pkg": "chaos-client",
+                "description": "Go client to communicate with Chaos DB API",
+                "website": "https://chaos.projectdiscovery.io/"
             },
             {
                 "version": "2.0.2",
@@ -1454,7 +1466,7 @@
                 "website": "https://codewhale.net"
             },
             {
-                "version": "0.177.3",
+                "version": "0.177.4",
                 "pkg": "codex",
                 "description": "OpenAI's Codex AI coding assistant",
                 "website": "https://github.com/openai/codex"
@@ -2036,6 +2048,12 @@
                 "website": "https://github.com/AdguardTeam/dnsproxy"
             },
             {
+                "version": "1.3.1",
+                "pkg": "dnsx",
+                "description": "Fast and multi-purpose DNS toolkit",
+                "website": "https://docs.projectdiscovery.io/opensource/dnsx/overview"
+            },
+            {
                 "version": "2.82.0",
                 "pkg": "docfx",
                 "description": "A documentation generation tool for API reference and Markdown files",
@@ -2186,7 +2204,7 @@
                 "website": "https://www.doxygen.nl/"
             },
             {
-                "version": "0.66.3",
+                "version": "0.67.1",
                 "pkg": "dprint",
                 "description": "Pluggable and configurable code formatting platform written in Rust.",
                 "website": "https://dprint.dev"
@@ -2198,10 +2216,16 @@
                 "website": "https://github.com/Azure/draft"
             },
             {
-                "version": "2.6.20434",
+                "version": "2.6.20799",
                 "pkg": "drmemory",
                 "description": "Memory monitoring tool capable of identifying memory-related programming errors such as accesses of uninitialized/unaddressable/freed memory, double frees, memory leaks, handle leaks, GDI API usage errors and accesses to un-reserved thread local storage slots.",
                 "website": "https://drmemory.org"
+            },
+            {
+                "version": "1.33.0",
+                "pkg": "droid-cli",
+                "description": "Factory's terminal-based AI coding agent",
+                "website": "https://docs.factory.com/droid-cli/overview"
             },
             {
                 "version": "1.9.0",
@@ -2288,7 +2312,7 @@
                 "website": "https://github.com/homeport/dyff"
             },
             {
-                "version": "11.92.20791",
+                "version": "11.92.20798",
                 "pkg": "dynamorio",
                 "description": "DynamoRIO is a runtime code manipulation system that supports code transformations on any part of a program, while it executes.",
                 "website": "https://dynamorio.org"
@@ -2516,7 +2540,7 @@
                 "website": "https://eza.rocks"
             },
             {
-                "version": "2.3.0",
+                "version": "2.3.1",
                 "pkg": "f2",
                 "description": "Batch renaming files and directories quickly and safely.",
                 "website": "https://f2.freshman.tech"
@@ -2702,7 +2726,7 @@
                 "website": "https://fluxcd.io"
             },
             {
-                "version": "0.5.32",
+                "version": "0.5.33",
                 "pkg": "flyctl",
                 "description": "Command line deployment/management client for fly.io services",
                 "website": "https://fly.io"
@@ -3668,7 +3692,7 @@
                 "website": "https://pemistahl.github.io/grex-js/"
             },
             {
-                "version": "1.0.106",
+                "version": "1.0.112",
                 "pkg": "grok-cli",
                 "description": "An extensible coding agent that can be used interactively, in scripts, or through the Agent Client Protocol",
                 "website": "https://x.ai/cli"
@@ -4034,13 +4058,13 @@
                 "website": "https://hub.github.com/"
             },
             {
-                "version": "0.172.1",
+                "version": "0.172.2",
                 "pkg": "hugo",
                 "description": "Speedy and flexible static site generator (without Sass/SCSS support)",
                 "website": "https://gohugo.io"
             },
             {
-                "version": "0.172.1",
+                "version": "0.172.2",
                 "pkg": "hugo-extended",
                 "description": "Speedy and flexible static site generator. (with Sass/SCSS support)",
                 "website": "https://gohugo.io"
@@ -4298,7 +4322,7 @@
                 "website": "https://github.com/jenkins-zh/jenkins-cli"
             },
             {
-                "version": "1.6.1",
+                "version": "1.7.0",
                 "pkg": "jcode",
                 "description": "Coding Agent Harness.",
                 "website": "https://jcode.sh"
@@ -4484,7 +4508,7 @@
                 "website": "https://github.com/mike-engel/jwt-cli"
             },
             {
-                "version": "3.17.130",
+                "version": "3.17.138",
                 "pkg": "jx",
                 "description": "Jenkins X provides automated CI+CD for Kubernetes with Preview Environments on Pull Requests",
                 "website": "https://jenkins-x.io/"
@@ -4910,7 +4934,7 @@
                 "website": "https://leancloud.cn/docs/leanengine_cli.html"
             },
             {
-                "version": "3.12.17",
+                "version": "3.12.18",
                 "pkg": "lean-ctx",
                 "description": "Context intelligence layer for AI agents.",
                 "website": "https://leanctx.com"
@@ -5048,7 +5072,7 @@
                 "website": "https://docs.mozilla.ai/llamafile"
             },
             {
-                "version": "1.1.22",
+                "version": "1.1.23",
                 "pkg": "llmfit",
                 "description": "A terminal tool that right-sizes LLM models to your system's RAM, CPU, and GPU.",
                 "website": "https://github.com/AlexsJones/llmfit"
@@ -5084,7 +5108,7 @@
                 "website": "https://strlen.com/lobster"
             },
             {
-                "version": "1.19.0",
+                "version": "1.19.1",
                 "pkg": "localsend-cli",
                 "description": "Share files to nearby devices. An open source cross-platform alternative to AirDrop. (CLI)",
                 "website": "https://localsend.org/"
@@ -5312,7 +5336,7 @@
                 "website": "https://github.com/mailhog/MailHog"
             },
             {
-                "version": "1.35.0",
+                "version": "1.35.1",
                 "pkg": "mailpit",
                 "description": "An email and SMTP testing tool with API for developers",
                 "website": "https://mailpit.axllent.org"
@@ -5378,7 +5402,7 @@
                 "website": "https://github.com/jacobdeichert/mask"
             },
             {
-                "version": "1.7.0",
+                "version": "1.8.1",
                 "pkg": "matcha",
                 "description": "A powerful, feature-rich email client for your terminal, built with Go and the charming Bubble Tea TUI library.",
                 "website": "https://matcha.email"
@@ -5402,7 +5426,7 @@
                 "website": "https://maven.apache.org/"
             },
             {
-                "version": "0.6.9",
+                "version": "0.7.0",
                 "pkg": "mcat",
                 "description": "Terminal image, video, and Markdown viewer.",
                 "website": "https://github.com/Skardyy/mcat"
@@ -5474,7 +5498,7 @@
                 "website": "https://www.meilisearch.com"
             },
             {
-                "version": "1.6.46",
+                "version": "1.6.47",
                 "pkg": "memcached",
                 "description": "Distributed memory object caching system",
                 "website": "https://memcached.org"
@@ -5492,13 +5516,13 @@
                 "website": "https://mergiraf.org"
             },
             {
-                "version": "0.12.3",
+                "version": "0.12.4",
                 "pkg": "merman-cli",
                 "description": "Headless Mermaid-compatible diagram renderer for SVG, PNG, JPEG, PDF, ASCII, and Unicode output.",
                 "website": "https://frankorz.com/merman/"
             },
             {
-                "version": "0.12.3",
+                "version": "0.12.4",
                 "pkg": "merman-lsp",
                 "description": "Local Mermaid language intelligence for .mmd, .mermaid, Markdown, and MDX documents.",
                 "website": "https://frankorz.com/merman/"
@@ -5766,6 +5790,12 @@
                 "pkg": "mole",
                 "description": "Deep clean, uninstall apps, optimize, analyze disk, and monitor Windows from the terminal.",
                 "website": "https://github.com/tw93/Mole/tree/windows"
+            },
+            {
+                "version": "20261023.01",
+                "pkg": "moltis",
+                "description": "Self-hosted AI assistant with a command-line interface, persistent memory and support for multiple model providers.",
+                "website": "https://moltis.org"
             },
             {
                 "version": "0.18.5.5",
@@ -6182,7 +6212,7 @@
                 "website": "https://nodejs.org"
             },
             {
-                "version": "0.7.0",
+                "version": "0.8.0",
                 "pkg": "noir",
                 "description": "Desktop Android leak auditor that maps app permissions and APK endpoints to data flows and generates rollback-safe remediations over adb.",
                 "website": "https://verlintas.dev/noir/"
@@ -6216,6 +6246,12 @@
                 "pkg": "nrfutil",
                 "description": "A unified command line utility for Nordic products.",
                 "website": "https://www.nordicsemi.com/Products/Development-tools/nRF-Util"
+            },
+            {
+                "version": "0.9.0",
+                "pkg": "nsh",
+                "description": "Command-line tools and runtimes for building Native Shell apps with TSX and Rust.",
+                "website": "https://nsh.dev"
             },
             {
                 "version": "1.3.0",
@@ -6278,7 +6314,7 @@
                 "website": "https://nullclaw.io"
             },
             {
-                "version": "0.25.2",
+                "version": "0.25.3",
                 "pkg": "numa",
                 "description": "A portable DNS resolver in a single binary.",
                 "website": "https://numa.rs"
@@ -6410,7 +6446,7 @@
                 "website": "https://github.com/abbodi1406/offlineinsiderenroll"
             },
             {
-                "version": "19.5.1",
+                "version": "19.6.0",
                 "pkg": "oh-my-pi",
                 "description": "AI Coding agent for the terminal \u2014 hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more (fork of pi).",
                 "website": "https://omp.sh"
@@ -6498,6 +6534,12 @@
                 "pkg": "opencode",
                 "description": "The open source AI coding agent",
                 "website": "https://opencode.ai"
+            },
+            {
+                "version": "2.100.22",
+                "pkg": "opencodex",
+                "description": "Universal provider proxy for OpenAI Codex and Claude Code",
+                "website": "https://opencodex.me"
             },
             {
                 "version": "9.21",
@@ -6914,7 +6956,7 @@
                 "website": "https://crates.io/crates/pik"
             },
             {
-                "version": "1.21.1",
+                "version": "1.21.3",
                 "pkg": "pipx",
                 "description": "Install and run Python applications in isolated environments",
                 "website": "https://pipx.pypa.io/"
@@ -7646,9 +7688,9 @@
                 "website": "https://github.com/electron/rcedit"
             },
             {
-                "version": "4.1.3",
+                "version": "5.0.0",
                 "pkg": "rclip",
-                "description": "AI-Powered Semantic Photo Search for the Command Line.",
+                "description": "grep for images \u2013 local, offline image search for the terminal",
                 "website": "https://github.com/yurijmikhalevich/rclip"
             },
             {
@@ -8384,6 +8426,12 @@
                 "website": "https://silverbullet.md"
             },
             {
+                "version": "2.4.1",
+                "pkg": "simple-acme",
+                "description": "A Simple ACME Client (fork of win-acme)",
+                "website": "https://simple-acme.com/"
+            },
+            {
                 "version": "0.8.0",
                 "pkg": "simple-http-server",
                 "description": "Simple http server",
@@ -8456,7 +8504,7 @@
                 "website": "https://github.com/github/smimesign"
             },
             {
-                "version": "1.41.0",
+                "version": "1.41.1",
                 "pkg": "smolvm",
                 "description": "Manage and run custom Linux virtual machines locally by using a portable, lightweight, self-contained virtual machine.",
                 "website": "https://smolmachines.com"
@@ -8784,6 +8832,12 @@
                 "pkg": "subconverter",
                 "description": "Utility to convert between various subscription format.",
                 "website": "https://github.com/tindy2013/subconverter"
+            },
+            {
+                "version": "2.17.0",
+                "pkg": "subfinder",
+                "description": "Fast passive subdomain enumeration tool",
+                "website": "https://docs.projectdiscovery.io/opensource/subfinder/overview"
             },
             {
                 "version": "0.2020.01.26",
@@ -9260,7 +9314,7 @@
                 "website": "https://tree-sitter.github.io/tree-sitter/"
             },
             {
-                "version": "2.48-26.12.09",
+                "version": "2.48-26.12.12",
                 "pkg": "trid",
                 "description": "A utility designed to identify file types from their binary signatures.",
                 "website": "https://www.mark0.net/soft-trid-e.html"
@@ -9332,7 +9386,7 @@
                 "website": "https://github.com/max-niederman/ttyper"
             },
             {
-                "version": "0.30.0",
+                "version": "0.31.0",
                 "pkg": "tuicr",
                 "description": "A code review TUI with vim keybindings. Export to GitHub or clipboard.",
                 "website": "https://tuicr.dev"
@@ -9944,7 +9998,7 @@
                 "website": "https://github.com/ramonvermeulen/whosthere"
             },
             {
-                "version": "0.7.5",
+                "version": "0.8.0",
                 "pkg": "wifit3",
                 "description": "A standalone USB Wi-Fi auditor for Linux, Windows, and macOS.",
                 "website": "https://github.com/derv82/wifit3"
@@ -9956,7 +10010,7 @@
                 "website": "https://wimlib.net"
             },
             {
-                "version": "2.2.9.1701",
+                "version": "2.4.1",
                 "pkg": "win-acme",
                 "description": "A Simple ACME Client",
                 "website": "https://www.win-acme.com"
@@ -10034,7 +10088,7 @@
                 "website": "https://winpython.github.io"
             },
             {
-                "version": "2.14.2",
+                "version": "2.15.0",
                 "pkg": "winsw",
                 "description": "A wrapper executable that can be used to host any executable as a Windows service",
                 "website": "https://winsw.github.io/"
@@ -10136,7 +10190,7 @@
                 "website": "https://github.com/jmacd/xdelta"
             },
             {
-                "version": "1.0.0-rc.106",
+                "version": "1.0.0-rc.107",
                 "pkg": "xerj",
                 "description": "AI search engine and MCP server for bots and agents",
                 "website": "https://xerj.org"
@@ -10298,7 +10352,7 @@
                 "website": "https://ytdl-org.github.io/youtube-dl/"
             },
             {
-                "version": "4.54.3",
+                "version": "4.55.1",
                 "pkg": "yq",
                 "description": "A portable command-line YAML processor",
                 "website": "https://mikefarah.gitbook.io/yq/"
@@ -10310,7 +10364,7 @@
                 "website": "http://www.malsmith.net/yori/"
             },
             {
-                "version": "2026.12.06",
+                "version": "2026.12.12",
                 "pkg": "yt-dlp",
                 "description": "A youtube-dl fork with additional features and fixes.",
                 "website": "https://github.com/yt-dlp/yt-dlp"
@@ -10472,7 +10526,7 @@
                 "website": "https://www.zvm.app"
             },
             {
-                "version": "0.2.1",
+                "version": "0.2.2",
                 "pkg": "zword",
                 "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
                 "website": "https://zword.to/"
@@ -10731,7 +10785,7 @@
                 "website": "https://alldup.de"
             },
             {
-                "version": "0.4.2629",
+                "version": "0.4.2642",
                 "pkg": "alma",
                 "description": "A powerful harness of its own, and the best herdr GUI.",
                 "website": "https://alma.now"
@@ -11442,7 +11496,7 @@
                 "version": "8.0",
                 "pkg": "bandizip",
                 "description": "Yet another typical ZIP archiver",
-                "website": "http://www.bandisoft.com/bandizip/"
+                "website": "https://www.bandisoft.com/bandizip/"
             },
             {
                 "version": "3.50a",
@@ -11889,7 +11943,7 @@
                 "website": "https://github.com/wagesj45/butterflow-ui"
             },
             {
-                "version": "2.6.3",
+                "version": "2.6.4",
                 "pkg": "butterfly",
                 "description": "Powerful, minimalistic, cross-platform, opensource note-taking app.",
                 "website": "https://butterfly.linwood.dev/"
@@ -12087,7 +12141,7 @@
                 "website": "https://cati.me"
             },
             {
-                "version": "4.0.52",
+                "version": "4.0.53",
                 "pkg": "cc-switch",
                 "description": "A desktop all-in-one assistant tool for AI coding agents.",
                 "website": "https://ccswitch.io"
@@ -12177,7 +12231,7 @@
                 "website": "https://chatboxai.app/"
             },
             {
-                "version": "26.1209.2770.0",
+                "version": "26.1209.5187.0",
                 "pkg": "chatgpt",
                 "description": "Desktop application for ChatGPT",
                 "website": "https://chatgpt.com/"
@@ -12915,7 +12969,7 @@
                 "website": "https://www.dbvis.com/"
             },
             {
-                "version": "0.6.79",
+                "version": "0.6.80",
                 "pkg": "dbx",
                 "description": "Lightweight, cross-platform database client",
                 "website": "https://dbxio.com"
@@ -13797,7 +13851,7 @@
                 "website": "https://element.io"
             },
             {
-                "version": "26.12-4788",
+                "version": "26.12-4828",
                 "pkg": "elisa",
                 "description": "Simple and easy-to-use music player",
                 "website": "https://apps.kde.org/elisa"
@@ -14073,7 +14127,7 @@
                 "website": "https://github.com/BleuBleu/FamiStudio"
             },
             {
-                "version": "288",
+                "version": "289",
                 "pkg": "fancontrol",
                 "description": "A highly customizable fan controlling software for Windows",
                 "website": "https://getfancontrol.com/"
@@ -14391,7 +14445,7 @@
                 "website": "https://fluentsearch.net/"
             },
             {
-                "version": "26.12.08",
+                "version": "26.12.20",
                 "pkg": "fluentcleaner",
                 "description": "Transparent, community-powered CCleaner alternative for Windows, featuring terminal control and multi-database support.",
                 "website": "https://github.com/builtbybel/FluentCleaner"
@@ -14511,7 +14565,7 @@
                 "website": "https://www.foobar2000.org/encoderpack"
             },
             {
-                "version": "0.16.0",
+                "version": "0.16.1",
                 "pkg": "fooyin",
                 "description": "A customisable desktop music player.",
                 "website": "https://fooyin.org/"
@@ -14523,7 +14577,7 @@
                 "website": "https://git-fork.com/"
             },
             {
-                "version": "7.5.2",
+                "version": "7.5.3",
                 "pkg": "forkgram",
                 "description": "Fork of Telegram Desktop with quality-of-life enhancements.",
                 "website": "https://t.me/forkgram"
@@ -14961,7 +15015,7 @@
                 "website": "https://github.com/geovens/gInk"
             },
             {
-                "version": "2.20.6",
+                "version": "2.20.7",
                 "pkg": "gisto",
                 "description": "Cross-platform gist snippets management desktop application to share code snippets fast and easily",
                 "website": "https://gisto.org/"
@@ -15159,7 +15213,7 @@
                 "website": "https://github.com/noidexe/godot-version-manager"
             },
             {
-                "version": "1.6.6",
+                "version": "1.6.7",
                 "pkg": "godothub",
                 "description": "The Ultimate Project Manager for Godot Engine.",
                 "website": "https://ryko.is-a.dev/godothub"
@@ -15375,7 +15429,7 @@
                 "website": "https://github.com/vzhd1701/gridplayer"
             },
             {
-                "version": "1.11.1",
+                "version": "1.11.2",
                 "pkg": "grok-bot",
                 "description": "Always-on AI agents from xAI and Cursor that work autonomously across your tools and apps.",
                 "website": "https://x.ai/bot"
@@ -15399,7 +15453,7 @@
                 "website": "https://www.mono-project.com/docs/gui/gtksharp/"
             },
             {
-                "version": "1.1.740",
+                "version": "1.1.742",
                 "pkg": "gtoolkit",
                 "description": "A moldable development environment.",
                 "website": "https://gtoolkit.com"
@@ -16203,7 +16257,7 @@
                 "website": "https://www.jabref.org"
             },
             {
-                "version": "0.25.143",
+                "version": "0.25.153",
                 "pkg": "jackett",
                 "description": "API Support for your favorite torrent trackers",
                 "website": "https://github.com/Jackett/Jackett"
@@ -16341,7 +16395,7 @@
                 "website": "https://github.com/ankitpokhrel/jira-cli"
             },
             {
-                "version": "2026.10.0",
+                "version": "2026.12.0",
                 "pkg": "jitsi-meet",
                 "description": "Secure, Simple and Scalable Video Conferences.",
                 "website": "https://jitsi.org/meet"
@@ -16521,7 +16575,7 @@
                 "website": "https://github.com/ciromattia/kcc"
             },
             {
-                "version": "26.12-7037",
+                "version": "26.12-7070",
                 "pkg": "kdeconnect",
                 "description": "Communications and data transfer between devices over local networks",
                 "website": "https://kdeconnect.kde.org/"
@@ -16659,7 +16713,7 @@
                 "website": "https://www.keyferret.com/"
             },
             {
-                "version": "3.13.0-20261208",
+                "version": "3.14.0-20261212",
                 "pkg": "keyguard",
                 "description": "Keyguard is an alternative client for the Bitwarden\u00ae platform, created to provide the best user experience possible",
                 "website": "https://keyguard.dev"
@@ -16791,7 +16845,7 @@
                 "website": "https://github.com/mattstermiller/koffee/"
             },
             {
-                "version": "0.117.4",
+                "version": "0.121.3",
                 "pkg": "koharu",
                 "description": "ML-powered manga translator, written in Rust.",
                 "website": "https://koharu.rs/"
@@ -16839,7 +16893,7 @@
                 "website": "https://kopia.io/"
             },
             {
-                "version": "1.2.0",
+                "version": "1.2.1",
                 "pkg": "kopuz",
                 "description": "A modern, lightweight, music player",
                 "website": "https://kopuz.moe/"
@@ -16857,7 +16911,7 @@
                 "website": "https://github.com/Kotlin/kotlin-interactive-shell"
             },
             {
-                "version": "0.8.4",
+                "version": "0.8.5",
                 "pkg": "kova",
                 "description": "Markdown presentation editor that turns plain Markdown into polished slides with live preview, multiple layouts, theming, and PPTX export.",
                 "website": "https://kova.md"
@@ -17019,7 +17073,7 @@
                 "website": "https://github.com/bergmeister/lazy-posh-git"
             },
             {
-                "version": "0.67.0",
+                "version": "0.68.0",
                 "pkg": "lazygit",
                 "description": "A simple terminal UI for git commands",
                 "website": "https://github.com/jesseduffield/lazygit"
@@ -17331,7 +17385,7 @@
                 "website": "https://github.com/InWILL/Locale_Remulator"
             },
             {
-                "version": "1.19.0",
+                "version": "1.19.1",
                 "pkg": "localsend",
                 "description": "Share files to nearby devices. An open source cross-platform alternative to AirDrop.",
                 "website": "https://localsend.org/"
@@ -17589,13 +17643,13 @@
                 "website": "https://marble.kde.org/index.php"
             },
             {
-                "version": "4.8.4",
+                "version": "5.0.0.2",
                 "pkg": "markdown-monster",
                 "description": "Markdown editing and weblog publishing tool",
                 "website": "https://markdownmonster.west-wind.com"
             },
             {
-                "version": "2.49.0",
+                "version": "2.51.0",
                 "pkg": "markeron",
                 "description": "Lightweight open-source screen annotation tool with click-through mode.",
                 "website": "https://markeron.cn"
@@ -17613,7 +17667,7 @@
                 "website": "https://github.com/marktext/marktext"
             },
             {
-                "version": "0.6.3",
+                "version": "0.7.0",
                 "pkg": "markview",
                 "description": "A fast, native Markdown reader with publication-quality typography",
                 "website": "https://github.com/szdytom/markview"
@@ -17775,7 +17829,7 @@
                 "website": "https://sourceforge.net/projects/megui/"
             },
             {
-                "version": "8.66",
+                "version": "8.88",
                 "pkg": "meinplatz",
                 "description": "Hard disk scan and folder size tool",
                 "website": "http://www.softwareok.com/?seite=Freeware/MeinPlatz"
@@ -18039,7 +18093,7 @@
                 "website": "https://getmonero.org"
             },
             {
-                "version": "1.9.4",
+                "version": "1.9.5",
                 "pkg": "moneymanagerex",
                 "description": "A free, cross-platform personal finance software",
                 "website": "https://moneymanagerex.org/"
@@ -18111,7 +18165,7 @@
                 "website": "https://rayburst.pages.dev"
             },
             {
-                "version": "0.4.75",
+                "version": "0.4.76",
                 "pkg": "motty",
                 "description": "SSH client with terminal, SFTP, port forwarding and an AI assistant",
                 "website": "https://motty.page"
@@ -18147,7 +18201,7 @@
                 "website": "http://mpesch3.de"
             },
             {
-                "version": "3.19.0",
+                "version": "3.20.0",
                 "pkg": "mp3rgain-gui",
                 "description": "Lossless MP3 volume adjustment - a modern mp3gain replacement written in Rust",
                 "website": "https://mp3rgain.tyna.ninja"
@@ -18231,7 +18285,7 @@
                 "website": "http://www.rjno1.com/mpv-easy-player/"
             },
             {
-                "version": "202612120037",
+                "version": "202612121237",
                 "pkg": "mpv-git",
                 "description": "A free, open source, and cross-platform media player",
                 "website": "https://mpv.io"
@@ -18273,7 +18327,7 @@
                 "website": "https://mremoteng.org/"
             },
             {
-                "version": "1.4.2",
+                "version": "1.4.3",
                 "pkg": "mrrss",
                 "description": "A modern, cross-platform desktop RSS reader.",
                 "website": "https://github.com/WCY-dt/MrRSS"
@@ -18579,7 +18633,7 @@
                 "website": "https://netbeans.apache.org"
             },
             {
-                "version": "0.85.0",
+                "version": "0.85.1",
                 "pkg": "netbird",
                 "description": "Connect your devices into a secure WireGuard\u00ae-based overlay network with SSO, MFA and granular access controls.",
                 "website": "https://netbird.io/"
@@ -18639,7 +18693,7 @@
                 "website": "https://www.netresec.com/?page=NetworkMiner"
             },
             {
-                "version": "0.6.83",
+                "version": "0.6.84",
                 "pkg": "nextai-translator",
                 "description": "Browser extension and cross-platform desktop application for translation based on ChatGPT API.",
                 "website": "https://github.com/nextai-translator/nextai-translator"
@@ -18813,7 +18867,7 @@
                 "website": "https://www.rizonesoft.com/downloads/notepad3/"
             },
             {
-                "version": "26.10r6392",
+                "version": "26.12r6496",
                 "pkg": "notepad4",
                 "description": "Light-weight Scintilla based text editor for Windows",
                 "website": "https://github.com/zufuliu/notepad4"
@@ -18909,7 +18963,7 @@
                 "website": "https://ntsc.rs/"
             },
             {
-                "version": "1.58.0",
+                "version": "1.59.0",
                 "pkg": "nuclear",
                 "description": "Modern music player focused on streaming from free sources",
                 "website": "https://nuclearplayer.com"
@@ -19047,7 +19101,7 @@
                 "website": "https://www.officetool.plus"
             },
             {
-                "version": "5.1.107",
+                "version": "5.1.108",
                 "pkg": "oh-my-openagent",
                 "description": "Your tool for real work. But it's an agent.",
                 "website": "https://omo.dev"
@@ -19095,7 +19149,7 @@
                 "website": "https://onecommander.com/"
             },
             {
-                "version": "3.3.0",
+                "version": "3.4.0",
                 "pkg": "onefetch",
                 "description": "Git repository summary on terminal",
                 "website": "https://github.com/o2sh/onefetch"
@@ -19533,7 +19587,7 @@
                 "website": "https://parsec.app"
             },
             {
-                "version": "0.21.1",
+                "version": "0.21.2",
                 "pkg": "paseo",
                 "description": "Orchestrate multiple coding agents from desktop and mobile",
                 "website": "https://paseo.sh"
@@ -19797,7 +19851,7 @@
                 "website": "https://picard.musicbrainz.org"
             },
             {
-                "version": "3.0.5",
+                "version": "3.1.0",
                 "pkg": "picgo",
                 "description": "Image uploader/manager",
                 "website": "https://picgo.app"
@@ -19887,7 +19941,7 @@
                 "website": "https://web.archive.org/web/20230604160403/https://sites.google.com/site/astropipp/home"
             },
             {
-                "version": "12.2.0.0",
+                "version": "12.3.0.0",
                 "pkg": "pixelflasher",
                 "description": "Pixel phone flashing GUI utility with features",
                 "website": "https://github.com/badabing2005/PixelFlasher"
@@ -20811,7 +20865,7 @@
                 "website": "https://www.ccleaner.com/recuva"
             },
             {
-                "version": "9.0.0",
+                "version": "9.1.0",
                 "pkg": "recyclarr",
                 "description": "A command-line application that will automatically synchronize recommended settings from the TRaSH guides to your Sonarr/Radarr instances.",
                 "website": "https://recyclarr.dev/"
@@ -21129,7 +21183,7 @@
                 "website": "https://rocket.chat"
             },
             {
-                "version": "0.7.4",
+                "version": "0.7.5",
                 "pkg": "ropy",
                 "description": "A clipboard manager built with Rust and GPUI",
                 "website": "https://github.com/StudentWeis/ropy"
@@ -21843,7 +21897,7 @@
                 "website": "https://sysprogs.com/SmarTTY/"
             },
             {
-                "version": "3.27.0",
+                "version": "3.27.1",
                 "pkg": "smoothcsv",
                 "description": "A powerful and intuitive tool for editing CSV files.",
                 "website": "https://smoothcsv.com/"
@@ -21915,7 +21969,7 @@
                 "website": "https://invent.kde.org/libraries/snoretoast"
             },
             {
-                "version": "1.8.4",
+                "version": "1.8.5",
                 "pkg": "snowshot",
                 "description": "A screenshot utility for capturing, annotating, pinning, and recognizing screen content.",
                 "website": "https://snowshot.top"
@@ -22113,7 +22167,7 @@
                 "website": "https://cmusphinx.github.io/"
             },
             {
-                "version": "2026-11-09T01.48.08",
+                "version": "2026-12-13T02.46.42",
                 "pkg": "spicetify-themes",
                 "description": "Community-created themes for Spicetify.",
                 "website": "https://github.com/spicetify/spicetify-themes"
@@ -22257,7 +22311,7 @@
                 "website": "https://standardnotes.org/"
             },
             {
-                "version": "0.32.0",
+                "version": "0.32.1",
                 "pkg": "stash",
                 "description": "An organizer for your porn.",
                 "website": "https://stashapp.cc"
@@ -22311,7 +22365,7 @@
                 "website": "https://stellarium.org"
             },
             {
-                "version": "3.5.0",
+                "version": "3.6.0",
                 "pkg": "stirling-pdf",
                 "description": "#1 Locally hosted web application that allows you to perform various operations on PDF files",
                 "website": "https://stirlingpdf.com"
@@ -22339,6 +22393,12 @@
                 "pkg": "stranslate",
                 "description": "A ready-to-use, ready-to-go translation and OCR tool developed by WPF",
                 "website": "https://stranslate.zggsong.com"
+            },
+            {
+                "version": "0.2.30",
+                "pkg": "strata",
+                "description": "Desktop app for chat, code and image input with OpenAI- and Anthropic-compatible localhost APIs.",
+                "website": "https://github.com/Niko1221/Strata"
             },
             {
                 "version": "8.0.0.24582",
@@ -23571,7 +23631,7 @@
                 "website": "https://github.com/FredrikNoren/ungit"
             },
             {
-                "version": "158.0.8127.107-1.1",
+                "version": "159.0.8154.58-1.1",
                 "pkg": "ungoogled-chromium",
                 "description": "Google Chromium, sans integration with Google.",
                 "website": "https://ungoogled-software.github.io/ungoogled-chromium-binaries/"
@@ -24033,13 +24093,13 @@
                 "website": "https://voicebox.sh"
             },
             {
-                "version": "0.6.0",
+                "version": "0.6.1",
                 "pkg": "voicestudio",
                 "description": "Open-source voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
                 "website": "https://voicestudio.sh"
             },
             {
-                "version": "26.2.0.476",
+                "version": "26.3.0.480",
                 "pkg": "volume2",
                 "description": "An advanced Windows volume control, which can be used as a complete replacement for the standard Windows volume control.",
                 "website": "https://irzyxa.blogspot.com/"
@@ -25023,7 +25083,7 @@
                 "website": "https://github.com/xournalpp/xournalpp"
             },
             {
-                "version": "24.15",
+                "version": "25.0",
                 "pkg": "xpipe",
                 "description": "A connection hub and remote file manager to access your entire server infrastructure from your local desktop",
                 "website": "https://xpipe.io/"
@@ -25257,7 +25317,7 @@
                 "website": "https://zed.dev/"
             },
             {
-                "version": "0.18.0",
+                "version": "0.19.0",
                 "pkg": "zedis",
                 "description": "A blazing-fast, native Redis GUI built with Rust and GPUI.",
                 "website": "https://github.com/vicanso/zedis"
@@ -25486,7 +25546,7 @@
                 "website": "https://www.audacityteam.org"
             },
             {
-                "version": "385",
+                "version": "391",
                 "pkg": "aurora-rgb",
                 "description": "A fork of Aurora, providing unified lighting effects across multiple brands and various games",
                 "website": "https://www.project-aurora.com/"
@@ -25522,7 +25582,7 @@
                 "website": "https://www.bandisoft.com/bandizip/old/6/"
             },
             {
-                "version": "0.43.6.12102026",
+                "version": "0.43.6.12122026",
                 "pkg": "beef-nightly",
                 "description": "Beef programming language compiler. (nightly version)",
                 "website": "https://www.beeflang.org/"
@@ -25582,7 +25642,7 @@
                 "website": "https://buck2.build/"
             },
             {
-                "version": "1.5.0-canary.1+379e8ceef",
+                "version": "1.5.0-canary.1+56684d3ec",
                 "pkg": "bun-canary",
                 "description": "Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.",
                 "website": "https://bun.sh/"
@@ -25612,7 +25672,7 @@
                 "website": "https://caret.io/"
             },
             {
-                "version": "4.0.52",
+                "version": "4.0.53",
                 "pkg": "cc-switch-pre",
                 "description": "A desktop all-in-one assistant tool for AI coding agents (Pre-release).",
                 "website": "https://ccswitch.io"
@@ -25630,7 +25690,7 @@
                 "website": "https://chromedriver.chromium.org/"
             },
             {
-                "version": "161.0.8215.0",
+                "version": "161.0.8216.0",
                 "pkg": "chromedriver-canary",
                 "description": "An open source tool for automated testing of webapps across many browsers",
                 "website": "https://chromedriver.chromium.org/"
@@ -25678,7 +25738,7 @@
                 "website": "https://cloudcompare.org/"
             },
             {
-                "version": "4.5.20261210",
+                "version": "4.5.20261212",
                 "pkg": "cmake-nightly",
                 "description": "Family of tools designed to build, test and package software",
                 "website": "https://cmake.org"
@@ -25690,7 +25750,7 @@
                 "website": "https://getcomposer.org/"
             },
             {
-                "version": "0.1.0-beta.226",
+                "version": "0.1.0-beta.227",
                 "pkg": "con-terminal-beta",
                 "description": "The Native Terminal Emulator with a builtin AI Harness (beta version).",
                 "website": "https://con.nowledge.co/"
@@ -25942,7 +26002,7 @@
                 "website": "https://www.jetbrains.com/dataspell/"
             },
             {
-                "version": "26.3.1-2026-12-11",
+                "version": "26.3.1-2026-12-12",
                 "pkg": "dbeaver-ea",
                 "description": "Database tool for developers, SQL programmers, database administrators and analysts. (Early Access)",
                 "website": "https://dbeaver.io"
@@ -25984,7 +26044,7 @@
                 "website": "https://www.syntevo.com/deepgit/"
             },
             {
-                "version": "0.2.2-rc.5",
+                "version": "0.3.0-rc.1",
                 "pkg": "deepseek-harness-pre",
                 "description": "Open-source agent harness developed by DeepSeek AI (desktop preview).",
                 "website": "https://deepseek.com/harness"
@@ -26098,7 +26158,7 @@
                 "website": "https://github.com/CircumSpector/DS4Windows"
             },
             {
-                "version": "2.4.1.104_canary_2026-12-05",
+                "version": "2.4.2.100_canary_2026-12-12",
                 "pkg": "duplicati-canary",
                 "description": "A free, open source, backup client that securely stores encrypted, incremental, compressed backups on cloud storage services and remote file servers. This is the Canary release.",
                 "website": "https://www.duplicati.com/"
@@ -26188,7 +26248,7 @@
                 "website": "https://ffmpeg.org"
             },
             {
-                "version": "20261211-129876-gaf226e2171",
+                "version": "20261212-129927-g09108af8f4",
                 "pkg": "ffmpeg-nightly",
                 "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
                 "website": "https://ffmpeg.org"
@@ -26200,25 +26260,25 @@
                 "website": "https://ffmpeg.org"
             },
             {
-                "version": "20261211-129876-gaf226e2171",
+                "version": "20261212-129927-g09108af8f4",
                 "pkg": "ffmpeg-shared-nightly",
                 "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
                 "website": "https://ffmpeg.org"
             },
             {
-                "version": "20261210-129784-gdbae3e20a8",
+                "version": "20261213-129943-ge31778ac9c",
                 "pkg": "ffmpeg-shared-yt-dlp-nightly",
                 "description": "FFmpeg nightly build (shared) for yt-dlp.",
                 "website": "https://github.com/yt-dlp/FFmpeg-Builds"
             },
             {
-                "version": "20261210-129784-gdbae3e20a8",
+                "version": "20261213-129943-ge31778ac9c",
                 "pkg": "ffmpeg-yt-dlp-nightly",
                 "description": "FFmpeg nightly build for yt-dlp.",
                 "website": "https://github.com/yt-dlp/FFmpeg-Builds"
             },
             {
-                "version": "2301",
+                "version": "2311",
                 "pkg": "filelight-nightly",
                 "description": "Disk usage visualizer",
                 "website": "https://apps.kde.org/filelight"
@@ -26242,7 +26302,7 @@
                 "website": "https://www.firefox.com/en-US/channel/desktop/developer"
             },
             {
-                "version": "164.0a1.20261211214655",
+                "version": "164.0a1.20261212214817",
                 "pkg": "firefox-nightly",
                 "description": "Nightly builds of Firefox: the popular open source web browser.",
                 "website": "https://www.mozilla.org/en-US/firefox/nightly/"
@@ -26296,7 +26356,7 @@
                 "website": "https://www.freecad.org"
             },
             {
-                "version": "3.34.3-dev0-2149.23aa571c6",
+                "version": "3.34.3-dev0-2150.b0347955f",
                 "pkg": "freerdp-nightly",
                 "description": "A free implementation of the Remote Desktop Protocol (RDP).",
                 "website": "https://www.freerdp.com/"
@@ -26308,7 +26368,7 @@
                 "website": "https://geeks3d.com/furmark/"
             },
             {
-                "version": "2026.12.12",
+                "version": "2026.12.13",
                 "pkg": "gallery-dl-nightly",
                 "description": "Command-line program to download image-galleries and -collections from several image hosting sites.",
                 "website": "https://github.com/mikf/gallery-dl"
@@ -26554,7 +26614,7 @@
                 "website": "https://www.google.com/chrome/beta"
             },
             {
-                "version": "161.0.8215.0",
+                "version": "161.0.8216.0",
                 "pkg": "googlechrome-canary",
                 "description": "Fast, secure, and free web browser, built for the modern web.",
                 "website": "https://www.google.com/chrome/canary"
@@ -26620,13 +26680,13 @@
                 "website": "https://github.com/cdarlint/winutils/"
             },
             {
-                "version": "20261207114214-6500a22cb",
+                "version": "20261212143543-c079ad446",
                 "pkg": "handbrake-cli-snapshot",
                 "description": "Snapshot releases of the video transcoder with extensive support for multiple formats. (CLI version)",
                 "website": "https://handbrake.fr"
             },
             {
-                "version": "20261207-6500a22cb",
+                "version": "20261212-c079ad446",
                 "pkg": "handbrake-snapshot",
                 "description": "Snapshot releases of the tool for converting video from nearly any format to a selection of modern, widely supported codecs.",
                 "website": "https://handbrake.fr"
@@ -26746,7 +26806,7 @@
                 "website": "https://iperf.fr/"
             },
             {
-                "version": "1797025838",
+                "version": "1797107500",
                 "pkg": "ipfilter-nightly",
                 "description": "Protects privacy and security when using Bit Torrent by blocking a list of potentially malicious peers.",
                 "website": "https://www.ipfilter.app/"
@@ -26776,13 +26836,13 @@
                 "website": "https://julialang.org/"
             },
             {
-                "version": "13166",
+                "version": "13190",
                 "pkg": "kate-nightly",
                 "description": "Multi-document editor",
                 "website": "https://apps.kde.org/kate"
             },
             {
-                "version": "7057",
+                "version": "7073",
                 "pkg": "kdeconnect-nightly",
                 "description": "Communications and data transfer between devices over local networks",
                 "website": "https://apps.kde.org/kdeconnect"
@@ -26806,19 +26866,19 @@
                 "website": "https://ki-editor.org"
             },
             {
-                "version": "10.99.0.7387.g6a5d598385",
+                "version": "10.99.0.7432.g080c70cec3",
                 "pkg": "kicad-lite-nightly",
                 "description": "Nightly build of KiCAD, an electronics design automation (EDA) suite.",
                 "website": "https://kicad.org"
             },
             {
-                "version": "10.99.0.7387.g6a5d598385",
+                "version": "10.99.0.7432.g080c70cec3",
                 "pkg": "kicad-nightly",
                 "description": "Nightly build of KiCAD, an electronics design automation (EDA) suite.",
                 "website": "https://kicad.org"
             },
             {
-                "version": "20261210",
+                "version": "20261212",
                 "pkg": "kodi-dev",
                 "description": "Open source home theater/media center software and entertainment hub for digital media",
                 "website": "https://kodi.tv/"
@@ -27148,13 +27208,13 @@
                 "website": "https://invisible-island.net/lynx/lynx.html"
             },
             {
-                "version": "0.1.6273",
+                "version": "0.1.6343",
                 "pkg": "magpie-ai-cli-latest",
                 "description": "Unified model, provider, and gateway manager for AI coding agents (latest CLI version).",
                 "website": "https://usemagpie.ai"
             },
             {
-                "version": "0.1.6273",
+                "version": "0.1.6343",
                 "pkg": "magpie-ai-latest",
                 "description": "Unified model, provider, and gateway manager for AI coding agents (latest version).",
                 "website": "https://usemagpie.ai"
@@ -27196,7 +27256,7 @@
                 "website": "https://github.com/MicaForEveryone/MicaForEveryone"
             },
             {
-                "version": "nightly-2026-12-12",
+                "version": "nightly-2026-12-13",
                 "pkg": "micro-nightly",
                 "description": "A terminal-based text editor that aims to be easy to use and intuitive, while also taking advantage of the full capabilities of modern terminals.",
                 "website": "https://micro-editor.github.io/"
@@ -27382,13 +27442,13 @@
                 "website": "https://github.com/neovide/neovide"
             },
             {
-                "version": "20261207-71bac11",
+                "version": "20261212-e91965a",
                 "pkg": "neovide-nightly",
                 "description": "A simple GUI for Neovim (nightly version)",
                 "website": "https://neovide.dev"
             },
             {
-                "version": "0.14.0-7",
+                "version": "0.14.0-19",
                 "pkg": "neovim-nightly",
                 "description": "Vim fork focused on extensibility and usability",
                 "website": "https://neovim.io"
@@ -27406,7 +27466,7 @@
                 "website": "https://nheko-reborn.github.io/"
             },
             {
-                "version": "28.0.0-nightly202612114d8f7d5cc6",
+                "version": "28.0.0-nightly20261212a8b5a64b24",
                 "pkg": "nodejs-nightly",
                 "description": "An asynchronous event driven JavaScript runtime designed to build scalable network applications. (nightly verison)",
                 "website": "https://nodejs.org"
@@ -27586,7 +27646,7 @@
                 "website": "https://odin-lang.org/"
             },
             {
-                "version": "2026-12-10",
+                "version": "2026-12-12",
                 "pkg": "odin-nightly",
                 "description": "General-purpose programming language with distinct typing, built for high performance, modern systems, and built-in data-oriented data types.",
                 "website": "https://odin-lang.org/"
@@ -27682,7 +27742,7 @@
                 "website": "https://opencode.ai"
             },
             {
-                "version": "0.0.0-dev-1435",
+                "version": "0.0.0-dev-1441",
                 "pkg": "opencode2-dev",
                 "description": "The open source AI coding agent. (v2)",
                 "website": "https://opencode.ai/v2"
@@ -27772,13 +27832,13 @@
                 "website": "https://msdn.microsoft.com/en-us/library/windows/desktop/aa370557(v=vs.85).aspx"
             },
             {
-                "version": "1797031130",
+                "version": "1797135177",
                 "pkg": "orcaslicer-nightly",
                 "description": "G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.)",
                 "website": "https://github.com/OrcaSlicer/OrcaSlicer"
             },
             {
-                "version": "2026-12-11",
+                "version": "2026-12-12",
                 "pkg": "oss-cad-suite-nightly",
                 "description": "Open source digital design and verification tools. Includes tools for RTL synthesis, formal hardware verification, place & route, FPGA programming, and testing with support for HDLs like Verilog, Migen and Amaranth.",
                 "website": "https://github.com/YosysHQ/oss-cad-suite-build"
@@ -28090,7 +28150,7 @@
                 "website": "https://www.getpostman.com/"
             },
             {
-                "version": "20261211-868-fb40b7a",
+                "version": "20261213-869-31a56f5",
                 "pkg": "pragtical-rolling",
                 "description": "The practical and pragmatic code editor (rolling release).",
                 "website": "https://pragtical.dev/"
@@ -28258,7 +28318,7 @@
                 "website": "https://www.python.org/"
             },
             {
-                "version": "48480971449",
+                "version": "48963619437",
                 "pkg": "qbittorrent-nightly",
                 "description": "Free and reliable P2P Bittorent client.",
                 "website": "https://github.com/qbittorrent/qBittorrent"
@@ -28282,7 +28342,7 @@
                 "website": "https://github.com/jurplel/qView"
             },
             {
-                "version": "4.6.2-r91053",
+                "version": "4.6.2-r91071",
                 "pkg": "r-patched",
                 "description": "A free software environment for statistical computing and graphics.",
                 "website": "https://www.r-project.org"
@@ -28354,7 +28414,7 @@
                 "website": "https://www.jetbrains.com/rider/"
             },
             {
-                "version": "2026-12-11-af5c961",
+                "version": "2026-12-13-baadc6a",
                 "pkg": "roc-nightly",
                 "description": "A fast, friendly, functional language (nightly version).",
                 "website": "https://www.roc-lang.org"
@@ -28480,7 +28540,7 @@
                 "website": "https://www.jetbrains.com/ruby/"
             },
             {
-                "version": "2026-12-12",
+                "version": "2026-12-13",
                 "pkg": "ruffle-nightly",
                 "description": "A Flash Player emulator written in Rust",
                 "website": "https://ruffle.rs/"
@@ -28672,13 +28732,13 @@
                 "website": "https://www.sql-workbench.eu/"
             },
             {
-                "version": "20261212-eb676b7",
+                "version": "20261213-10eca59",
                 "pkg": "sqlitebrowser-nightly",
                 "description": "DB Browser for SQLite (DB4S) project (nightly build)",
                 "website": "https://github.com/sqlitebrowser/sqlitebrowser"
             },
             {
-                "version": "0.32.0-40-g8777c0bee",
+                "version": "0.32.1-42-gc77238038",
                 "pkg": "stash-dev",
                 "description": "An organizer for your porn. (Dev release channel)",
                 "website": "https://stashapp.cc"
@@ -28732,7 +28792,7 @@
                 "website": "https://www.sumatrapdfreader.org/free-pdf-reader"
             },
             {
-                "version": "2026.1210.14002",
+                "version": "2026.1213.34013",
                 "pkg": "sunshine-pre",
                 "description": "A Gamestream host for Moonlight",
                 "website": "https://github.com/SunshineStream/Sunshine"
@@ -28840,7 +28900,7 @@
                 "website": "https://github.com/tesseract-ocr/tessdata_fast"
             },
             {
-                "version": "0.6.0-nightly.9",
+                "version": "0.6.0-nightly.11",
                 "pkg": "thinkrail-nightly",
                 "description": "The worktree IDE by JetBrains for the pi coding agent (nightly version).",
                 "website": "https://thinkrail.ai"
@@ -28960,13 +29020,13 @@
                 "website": "https://github.com/2dust/v2rayN"
             },
             {
-                "version": "8.0.4",
+                "version": "8.0.5",
                 "pkg": "v2rayn-desktop-pre",
                 "description": "v2rayN (Avalonia-UI-based pre-release version) is a GUI client for V2Ray, with support for Xray, sing-box, and other compatible cores.",
                 "website": "https://github.com/2dust/v2rayN"
             },
             {
-                "version": "8.0.4",
+                "version": "8.0.5",
                 "pkg": "v2rayn-pre",
                 "description": "v2rayN (WPF-based pre-release version) is a GUI client for V2Ray, with support for Xray, sing-box, and other compatible cores.",
                 "website": "https://github.com/2dust/v2rayN"
@@ -28996,7 +29056,7 @@
                 "website": "https://vivaldi.com/"
             },
             {
-                "version": "20261211",
+                "version": "20261213",
                 "pkg": "vlc-nightly",
                 "description": "A free and open source multimedia player and framework that plays most multimedia files as well as DVDs, Audio CDs, VCDs, and various streaming protocols.",
                 "website": "https://www.videolan.org/"
@@ -29008,7 +29068,7 @@
                 "website": "https://www.videolan.org/"
             },
             {
-                "version": "1.151.0-1797000440599",
+                "version": "1.151.0-1797044057966",
                 "pkg": "vscode-insiders",
                 "description": "Visual Studio Code is a lightweight but powerful source code editor (Insiders, Portable Edition).",
                 "website": "https://code.visualstudio.com/insiders"
@@ -29206,7 +29266,7 @@
                 "website": "https://www.un4seen.com/xmplay.html"
             },
             {
-                "version": "1.3.8-20261210",
+                "version": "1.3.8-20261213",
                 "pkg": "xournalpp-nightly",
                 "description": "A handwriting notetaking software with PDF annotation support",
                 "website": "https://github.com/xournalpp/xournalpp"
@@ -29224,25 +29284,25 @@
                 "website": "https://github.com/blackjack4494/yt-dlc/"
             },
             {
-                "version": "2026.12.12.002734",
+                "version": "2026.12.12.234742",
                 "pkg": "yt-dlp-master",
                 "description": "yt-dlp (official) master builds",
                 "website": "https://github.com/yt-dlp/yt-dlp-master-builds"
             },
             {
-                "version": "2026.12.10.232943",
+                "version": "2026.12.12.235104",
                 "pkg": "yt-dlp-nightly",
                 "description": "yt-dlp (official) nightly builds",
                 "website": "https://github.com/yt-dlp/yt-dlp-nightly-builds"
             },
             {
-                "version": "2026-12-11",
+                "version": "2026-12-12",
                 "pkg": "zed-nightly",
                 "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. It's also open source. (Unofficial build)",
                 "website": "https://zed.dev/"
             },
             {
-                "version": "2026-12-11",
+                "version": "2026-12-12",
                 "pkg": "zed-opengl-nightly",
                 "description": "Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. It's also open source. (Unofficial build)",
                 "website": "https://zed.dev/"
